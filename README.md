@@ -1,16 +1,35 @@
-## Hi there 👋
+Hi, I'm Siddharthan V 👋
 
-<!--
-**SidScales/SidScales** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Growth Optimization & Experimentation Leader
 
-Here are some ideas to get you started:
+I transform attribution blind spots into growth engines. I specialize in bridging the gap between high-level business strategy and technical experimentation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📂 My Expertise
+
+Strategy over Vanity: Incrementality thinking and validating real business growth.
+
+CRO Operations: Scaling experimentation velocity using automation.
+
+Data Integrity: Resolving attribution gaps and mapping complex customer journeys.
+
+🛠 Tech Stack
+
+Experimentation: Adobe Target, Optimizely, VWO
+
+Analytics: GA4, Microsoft Clarity, Funnel Analysis
+
+Automation: Make.com, Python for Data, SQL
+
+📊 Impact Highlights
+
+Restored Spend Confidence: Resolved Q4 attribution gaps for high-scale year-end campaigns.
+
+Conversion Lift: Achieved 5-10% lift via friction reduction and funnel experimentation.
+
+📫 Connect with me
+
+📧 Email Me
+
+💼 Portfolio Website
+
+"Turning data into decisions, and tests into triumphs."
